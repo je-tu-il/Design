@@ -1,0 +1,16 @@
+GOGOL · DEUX TIGES PARALLÈLES · CONTRÔLES NUMÉRIQUES
+
+Architecture à 100 étages. Deux tiges fixes de Ø8 mm et 50 rotors mobiles sur chaque tige.
+Le pignon de 18 dents entraîne la couronne suivante, de 180 dents. Rapport idéal final 10⁻¹⁰⁰.
+Deux plans d'assemblage, des maillages fermés et une nomenclature contrôlée sur les plateaux 3MF.
+Contrôle des flancs à 301 positions sur un pas de dent, à l'entraxe nominal et à ±0,05 mm.
+À l'entraxe nominal, la marge entre une pointe de grande roue et le moyeu sur l'autre tige vaut 0,49 mm.
+Chaque paire est alignée sur 2,80 mm. Les deux appuis et leurs semelles sont dégagés des dentures.
+Rapport de conduite calculé de 1,338. Séparation XY entre les pièces des plateaux, au moins 2 mm.
+
+6 étages · 26 pièces imprimées montées + jauge.
+4 impressions sur plateau 256 mm, en comptant les répétitions.
+100 étages · 214 pièces imprimées montées + jauge.
+27 impressions sur plateau 256 mm, en comptant les répétitions.
+
+Les jeux, la flèche des tiges et l'effort de rotation restent à éprouver sur l'objet physique.

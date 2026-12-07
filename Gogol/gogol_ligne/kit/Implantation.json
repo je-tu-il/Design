@@ -1,0 +1,489 @@
+{
+  "4": {
+    "piece_quantities": {
+      "Socle_Entree_2_axes": 1,
+      "Socle_Droit_3_axes": 1,
+      "05_Bague_basse_1_65": 4,
+      "08_Pignon_et_moyeu_entree": 1,
+      "09_Bras_manivelle": 1,
+      "10_Poignee_manivelle": 1,
+      "07_Capuchon_axe": 5,
+      "01_Rotor_court_A_B": 3,
+      "03_Cadran_tige_longue_A": 2,
+      "06_Bague_haute_7_25_B": 1,
+      "04_Cadran_tige_courte_B_C": 2,
+      "02_Rotor_long_C_a_retourner": 1,
+      "11_Jauge_39_60": 1
+    },
+    "plateaux": {
+      "01_Essai.3mf": {
+        "Socle_Droit_3_axes": 1,
+        "Socle_Entree_2_axes": 1,
+        "01_Rotor_court_A_B": 1,
+        "11_Jauge_39_60": 1,
+        "09_Bras_manivelle": 1,
+        "10_Poignee_manivelle": 1,
+        "08_Pignon_et_moyeu_entree": 1,
+        "07_Capuchon_axe": 5,
+        "05_Bague_basse_1_65": 4,
+        "06_Bague_haute_7_25_B": 1
+      },
+      "02_Essai.3mf": {
+        "01_Rotor_court_A_B": 2,
+        "02_Rotor_long_C_a_retourner": 1,
+        "03_Cadran_tige_longue_A": 2,
+        "04_Cadran_tige_courte_B_C": 2
+      }
+    },
+    "dimensions": [
+      205.82,
+      86,
+      41.5
+    ],
+    "rail": [
+      [
+        "Socle_Entree_2_axes",
+        0.19,
+        87.02,
+        0,
+        1
+      ],
+      [
+        "Socle_Droit_3_axes",
+        87.59,
+        118.42,
+        2,
+        4
+      ]
+    ],
+    "matches": {
+      "contact": 1.2172294584402519,
+      "hub_clearance": 0.4200000000000026,
+      "free_gear_clearance": 38.39040000000001
+    }
+  },
+  "100": {
+    "piece_quantities": {
+      "Socle_Entree_2_axes": 1,
+      "Socle_Droit_3_axes": 32,
+      "Socle_Final_3_axes": 1,
+      "05_Bague_basse_1_65": 68,
+      "08_Pignon_et_moyeu_entree": 1,
+      "09_Bras_manivelle": 1,
+      "10_Poignee_manivelle": 1,
+      "07_Capuchon_axe": 101,
+      "01_Rotor_court_A_B": 67,
+      "03_Cadran_tige_longue_A": 34,
+      "06_Bague_haute_7_25_B": 33,
+      "04_Cadran_tige_courte_B_C": 66,
+      "02_Rotor_long_C_a_retourner": 33,
+      "11_Jauge_39_60": 1
+    },
+    "plateaux": {
+      "01_Ardoise.3mf": {
+        "Socle_Final_3_axes": 1,
+        "Socle_Droit_3_axes": 1,
+        "07_Capuchon_axe": 101,
+        "05_Bague_basse_1_65": 57
+      },
+      "02_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2,
+        "05_Bague_basse_1_65": 11,
+        "06_Bague_haute_7_25_B": 33
+      },
+      "03_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "04_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "05_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "06_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "07_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "08_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "09_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "10_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "11_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "12_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "13_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "14_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "15_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "16_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 2
+      },
+      "17_Ardoise.3mf": {
+        "Socle_Droit_3_axes": 1,
+        "Socle_Entree_2_axes": 1
+      },
+      "18_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4,
+        "08_Pignon_et_moyeu_entree": 1
+      },
+      "19_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "20_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "21_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "22_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "23_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "24_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "25_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "26_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "27_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "28_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "29_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "30_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "31_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "32_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "33_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 4
+      },
+      "34_Ivoire.3mf": {
+        "01_Rotor_court_A_B": 3,
+        "02_Rotor_long_C_a_retourner": 1
+      },
+      "35_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "36_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "37_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "38_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "39_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "40_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "41_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "42_Ivoire.3mf": {
+        "02_Rotor_long_C_a_retourner": 4
+      },
+      "43_Champagne.3mf": {
+        "11_Jauge_39_60": 1,
+        "09_Bras_manivelle": 1,
+        "03_Cadran_tige_longue_A": 4,
+        "04_Cadran_tige_courte_B_C": 6,
+        "10_Poignee_manivelle": 1
+      },
+      "44_Titane.3mf": {
+        "03_Cadran_tige_longue_A": 25
+      },
+      "45_Titane.3mf": {
+        "03_Cadran_tige_longue_A": 5,
+        "04_Cadran_tige_courte_B_C": 20
+      },
+      "46_Titane.3mf": {
+        "04_Cadran_tige_courte_B_C": 25
+      },
+      "47_Titane.3mf": {
+        "04_Cadran_tige_courte_B_C": 15
+      }
+    },
+    "dimensions": [
+      4027.62,
+      86,
+      41.5
+    ],
+    "rail": [
+      [
+        "Socle_Entree_2_axes",
+        0.19,
+        87.02,
+        0,
+        1
+      ],
+      [
+        "Socle_Droit_3_axes",
+        87.59,
+        118.42,
+        2,
+        4
+      ],
+      [
+        "Socle_Droit_3_axes",
+        206.39,
+        118.42,
+        5,
+        7
+      ],
+      [
+        "Socle_Droit_3_axes",
+        325.19,
+        118.42,
+        8,
+        10
+      ],
+      [
+        "Socle_Droit_3_axes",
+        443.99,
+        118.42,
+        11,
+        13
+      ],
+      [
+        "Socle_Droit_3_axes",
+        562.79,
+        118.42,
+        14,
+        16
+      ],
+      [
+        "Socle_Droit_3_axes",
+        681.59,
+        118.42,
+        17,
+        19
+      ],
+      [
+        "Socle_Droit_3_axes",
+        800.39,
+        118.42,
+        20,
+        22
+      ],
+      [
+        "Socle_Droit_3_axes",
+        919.19,
+        118.42,
+        23,
+        25
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1037.99,
+        118.42,
+        26,
+        28
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1156.79,
+        118.42,
+        29,
+        31
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1275.59,
+        118.42,
+        32,
+        34
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1394.39,
+        118.42,
+        35,
+        37
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1513.19,
+        118.42,
+        38,
+        40
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1631.99,
+        118.42,
+        41,
+        43
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1750.79,
+        118.42,
+        44,
+        46
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1869.59,
+        118.42,
+        47,
+        49
+      ],
+      [
+        "Socle_Droit_3_axes",
+        1988.39,
+        118.42,
+        50,
+        52
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2107.19,
+        118.42,
+        53,
+        55
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2225.99,
+        118.42,
+        56,
+        58
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2344.79,
+        118.42,
+        59,
+        61
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2463.59,
+        118.42,
+        62,
+        64
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2582.39,
+        118.42,
+        65,
+        67
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2701.19,
+        118.42,
+        68,
+        70
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2819.99,
+        118.42,
+        71,
+        73
+      ],
+      [
+        "Socle_Droit_3_axes",
+        2938.79,
+        118.42,
+        74,
+        76
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3057.59,
+        118.42,
+        77,
+        79
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3176.39,
+        118.42,
+        80,
+        82
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3295.19,
+        118.42,
+        83,
+        85
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3413.99,
+        118.42,
+        86,
+        88
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3532.79,
+        118.42,
+        89,
+        91
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3651.59,
+        118.42,
+        92,
+        94
+      ],
+      [
+        "Socle_Droit_3_axes",
+        3770.39,
+        118.42,
+        95,
+        97
+      ],
+      [
+        "Socle_Final_3_axes",
+        3889.19,
+        138.62,
+        98,
+        100
+      ]
+    ],
+    "matches": {
+      "contact": 1.2172294584402519,
+      "hub_clearance": 0.4200000000000026,
+      "free_gear_clearance": 38.39040000000001
+    }
+  }
+}

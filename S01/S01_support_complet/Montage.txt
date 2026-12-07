@@ -1,0 +1,50 @@
+Silence S01 | Support central en paysage | Prototype de montage
+
+IMPRESSION
+Importer les STL en millimètres, à 100 %, dans Bambu Studio.
+01 demi-collier × 2. 02 collier avec patte × 2. 03 lame réglable × 4.
+04 berceau × 1. 05 butée amovible × 1. Total : 10 pièces.
+Poser chaque pièce sur son grand dos plat, gorges des colliers vers le haut.
+Les lèvres du berceau ont un surplomb de 3 mm. Examiner leur dessous
+dans l'aperçu du trancheur et retirer tout support avant d'insérer le téléphone.
+
+VISSERIE À PRÉVOIR
+Vis traversantes M4, rondelles et écrous freinés pour les parties fixes.
+Les longueurs ci-dessous sont indicatives, sous tête.
+4 × M4×25 pour fermer les colliers (2 par rétro).
+2 × M4×22 ou 25 pour relier les pattes aux lames.
+4 × M4×20 pour assembler les deux lames de chaque bras.
+2 × M4×16 à tête bombée basse pour le dos du berceau (tête Ø ≤ 8,5 mm,
+hauteur ≤ 3 mm). La tête vient dans le logement côté téléphone.
+2 × M4×25 avec rondelles et écrous moletés pour la butée amovible.
+Vérifier l'engagement des écrous et le dégagement des extrémités au montage.
+
+ASSEMBLAGE
+1. Sur chaque tige placer 01 et 02 gorge contre gorge, la patte de 02
+orientée vers le centre du guidon. Présenter les deux vis de fermeture.
+Vérifier que le collier serre effectivement la tige avant que les faces
+planes arrivent en butée. Si le collier tourne ou coulisse, arrêter l'essai.
+2. Pour chaque bras, superposer deux lames tête-bêche, rangées de trous
+l'une sur l'autre. Le trou isolé de chaque lame est une extrémité du bras.
+Relier une extrémité à la patte du collier, l'autre au dos du berceau.
+Utiliser deux vis distinctes dans le chevauchement de chaque bras. Prendre
+les trous alignés les plus éloignés possible l'un de l'autre.
+3. Depuis la selle, centrer le berceau sous le compteur. Régler les deux
+bras en longueur puis en angle aux extrémités. Les deux points de fixation
+du berceau sont espacés de 108 mm. Les assemblages à plat demandent que
+les faces d'appui soient parallèles. Si elles ne s'alignent pas librement,
+relever l'angle nécessaire pour adapter les pattes.
+4. Glisser le téléphone par la droite, dans les deux rainures. Poser
+la butée 05 sur le prolongement droit du berceau et la fixer aux deux
+trous. Pour un démontage à la main, placer les molettes du côté accessible.
+Le logement fait 151,6 × 76,4 mm, avec 11,5 mm entre le dos et les lèvres.
+Mesurer la coque, y compris la bosse photo. Si le téléphone est plus mince,
+ajuster le jeu avec des patins souples derrière la coque. Vérifier que les
+lèvres retiennent la coque et que les touches restent libres.
+5. Premier montage scooter immobilisé avec un lest de taille et de masse
+comparables. Vérifier les deux butées de direction, les leviers de frein,
+les câbles, la lecture du compteur et l'espace nécessaire au retrait latéral.
+Tester la rotation des pattes, le glissement des colliers et la retenue
+du lest. La tenue aux vibrations et à la fatigue en circulation reste
+à valider. Le profil récupéré a servi au gabarit ; l'assemblage complet
+n'a pas fait l'objet d'un essai physique.

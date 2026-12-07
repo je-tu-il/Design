@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOGOL — 100 étages</title>
+<style>
+:root{color-scheme:dark;--bg:#14181b;--card:#1b2024;--edge:#394249;--text:#f1ece0;--dim:#b8babb;--gold:#e0b380;--cool:#9fb8c7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,sans-serif}
+.wrap{max-width:1240px;width:calc(100% - 48px);margin:auto}
+header{border-bottom:1px solid var(--edge);padding:16px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header strong{letter-spacing:.22em;font-size:13px;color:var(--gold)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+a{color:var(--text);text-decoration-thickness:1px;text-underline-offset:4px}
+nav a{color:var(--dim);text-decoration:none}
+a:hover{color:var(--gold)}
+main{padding-top:38px;padding-bottom:68px}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(235px,1fr);align-items:end;gap:27px;margin-bottom:29px}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.048em;margin:0;line-height:.98}
+h1{font-size:clamp(70px,10vw,142px)}
+h2{font-size:clamp(36px,5vw,58px);margin:0 0 17px}
+h3{margin:0 0 .7em;line-height:1.3;font-size:18px}
+p{margin:0 0 .9em;color:var(--dim)}
+.hero p{max-width:43ch;margin:0 0 8px;padding-left:17px;border-left:1px solid var(--gold)}
+.hero sup{font:italic .26em Georgia,serif;color:var(--gold);letter-spacing:0;vertical-align:top}
+.workspace{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(275px,1fr);gap:15px;align-items:stretch}
+.card,.box,details{border:1px solid var(--edge);border-radius:12px;background:var(--card)}
+.card{overflow:hidden;min-width:0}
+.cap{padding:14px 19px;border-bottom:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cap strong{font-size:13px}
+.cap span,.caption,.small{color:var(--dim);font-size:12px}
+.map{width:100%;display:block;background:#171c20;touch-action:manipulation}
+.map .station{cursor:pointer;outline:none}
+.map .station:focus-visible .screen,.map .station.selected .screen{stroke:#edbd86;stroke-width:1.1}
+.cap output{color:var(--gold)}
+.tracker{padding:19px;display:grid;gap:16px;align-content:start}
+label{display:block;font-weight:650;margin-bottom:6px}
+input,button{font:inherit;border:1px solid var(--edge);border-radius:6px}
+input{width:100%;padding:9px 12px;color:var(--text);background:#12161a;font-family:Consolas,monospace}
+button{background:#263038;color:var(--text);padding:7px 11px;cursor:pointer}
+button:hover,button:focus-visible{border-color:var(--gold)}
+.buttons{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px}
+.em{background:var(--gold);color:#1d1d1c;border-color:var(--gold);font-weight:650}
+.fact{border-top:1px solid var(--edge);padding-top:13px}
+.fact strong{font:33px/1.05 Georgia,serif;color:var(--gold);display:block;margin-bottom:4px}
+.mono{font-family:Consolas,monospace;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.meter{height:5px;border-radius:5px;overflow:hidden;background:#354048;margin:8px 0}
+.meter div{width:0%;height:100%;background:var(--gold)}
+#invalid{color:#ffba94;margin-top:6px;min-height:16px}
+section{padding-top:47px;scroll-margin-top:10px}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.box{padding:17px}
+.box p:last-child{margin-bottom:0}
+.status{font-weight:650;color:var(--gold)}
+.guide{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(245px,1fr);gap:15px}
+ol{padding:0 0 0 20px;margin:0}
+li+li{margin-top:10px}
+li::marker{color:var(--gold)}
+ul{padding-left:20px}
+.table-wrap{overflow:auto;border:1px solid var(--edge);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:normal}
+th,td{border-bottom:1px solid var(--edge);padding:10px 12px;text-align:left}
+thead th{background:#273138}
+tbody tr:last-child td{border-bottom:0}
+code{color:var(--cool);font-size:.93em;overflow-wrap:anywhere}
+details{padding:13px 16px;margin-top:12px}
+summary{cursor:pointer;font-weight:650}
+details p:first-of-type{margin-top:10px}
+details p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--edge);padding:22px 0 33px;color:var(--dim);font-size:12px}
+.statusline{padding-left:16px;border-left:1px solid var(--gold)}
+@media(max-width:850px){.workspace,.guide{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero p{margin-top:4px}}
+@media(max-width:480px){.wrap{width:calc(100% - 28px)}nav{gap:10px;font-size:12px}.cap{padding:10px}.cap span{font-size:11px}main{padding-top:26px}}
+@media print{:root{color-scheme:light;--bg:white;--card:white;--edge:#ccc;--text:#171717;--dim:#444;--gold:#795126;--cool:#315165}.wrap{width:100%}.buttons,nav{display:none}.card,.box{break-inside:avoid}.workspace,.guide{display:block}.map{background:#171c20;print-color-adjust:exact}section{padding-top:25px}}
+</style>
+<header><div class="wrap"><strong>GOGOL</strong><nav aria-label="Navigation"><a href="#suivi">Compteur</a><a href="#etat">État du projet</a><a href="#montage">Montage</a><a href="#pieces">Pièces</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><h1>Gogol<sup>10¹⁰⁰</sup></h1><p>Cent étages à engrenages. Dix tours à l’entrée d’un étage donnent un tour à sa sortie. Le dernier cadran boucle après un gogol de tours de manivelle.</p></div>
+<div class="workspace" id="suivi">
+  <div class="card">
+    <div class="cap"><strong>Grille mécanique</strong><span>Cent cadrans · trajet en serpentin</span></div>
+    <svg viewBox="-82 -38 610 568" class="map" id="map" aria-label="Plan des 100 étages" role="group"></svg>
+    <div class="cap"><span>Cliquer sur un cadran pour lire son état.</span><output id="selection">Étage 001</output></div>
+  </div>
+  <div class="card tracker">
+    <div>
+      <label for="turns">Tours complets de manivelle</label>
+      <input id="turns" value="0" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="saved invalid">
+      <div class="buttons"><button id="plus" class="em">+1 tour</button><button id="ten">+10 tours</button><button id="hundred">+100 tours</button><button id="goal">10¹⁰⁰</button><button id="zero">Remettre à zéro</button></div>
+      <div id="invalid" class="small" aria-live="polite"></div>
+      <div id="saved" class="small">Saisie manuelle d’après tes tours réels, mémorisée dans ce navigateur. Accepte les entiers et une puissance comme 10^25.</div>
+    </div>
+    <div class="fact"><span class="small">Étages ayant fait au moins un tour complet</span><strong id="progress">0 / 100</strong><div class="meter" role="progressbar" id="levelMeter" aria-label="Étages ayant bouclé" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div><div class="small" id="next"></div></div>
+    <div class="fact"><span class="small">Fraction d’un gogol</span><strong class="mono" id="fraction">0 %</strong><div class="small mono" id="exact"></div></div>
+    <div class="fact"><span class="small" id="selectedLabel">Étage 001</span><strong id="digit">Index 0</strong><div class="small" id="detail"></div></div>
+  </div>
+</div>
+
+<section id="etat"><h2>État du projet</h2><div class="boxes">
+  <div class="box"><h3>Conception</h3><p><span class="status">Terminée.</span> Cent étages, 201 axes et 26 panneaux. Encombrement du mécanisme monté d’environ 597 × 555 × 47 mm, hors planche support.</p></div>
+  <div class="box"><h3>Vérification numérique</h3><p><span class="status">Terminée.</span> Maillages fermés, dentures contrôlées sur un pas et vérification des engrènements voisins sur les quatre plans.</p></div>
+  <div class="box"><h3>Essai sur pièce</h3><p><span class="status">À faire.</span> Imprimer le prototype, régler les ajustements et vérifier la rotation à deux étages avant d'imprimer la série.</p></div>
+</div></section>
+
+<section id="montage"><h2>Impression et montage</h2>
+<div class="guide">
+  <div class="box"><h3>Prototype à deux étages</h3><ol>
+    <li>Ouvrir <code>Impression/01_Essai_2_etages/Plateaux_180mm/01_Essai.3mf</code> dans le trancheur. Le 3MF porte uniquement les modèles et leur placement. Assigner un filament à toutes les pièces pour le premier essai.</li>
+    <li>Imprimer à plat selon le placement fourni, buse 0,4 mm, couche 0,16 ou 0,20 mm, trois périmètres, sans supports. Réduire la compensation de pied d’éléphant uniquement si les pièces flottent après ébavurage. Pour les moyeux hauts, prévoir une bordure de 3 mm si l’adhérence le demande, en isolant ces pièces sur leur propre plateau.</li>
+    <li>Essayer la jauge à six trous. Diamètres de gauche à droite, 2,92 / 3,04 / 3,16 / 3,28 / 3,48 / 3,60 mm. L’axe Ø3 doit être fixe dans le socle et tourner librement dans le moyeu. Préassembler un axe avant de coller. Si nécessaire, dégager un alésage trop serré à la main avec un foret ou un alésoir de taille adaptée.</li>
+    <li>Insérer les cinq axes lisses Ø3 × 35 mm, affleurants côté dessous. Les immobiliser avec une goutte de cyano uniquement sur le dessous si nécessaire. Installer chaque rondelle, puis son moyeu. Empiler les pièces du tableau du bas vers le haut.</li>
+    <li>Poser les coiffes, les cadrans et la manivelle. Pour le bouton, coller un axe Ø4 × 17 mm à travers le bras et le bouton. Poser chaque capuchon sur son axe acier en conservant environ 0,4 mm de déplacement libre au-dessus du cadran. Orienter les flèches fixes vers le centre des cadrans et les immobiliser dans leurs trous si nécessaire.</li>
+    <li>Faire tourner doucement pour prendre le jeu. Positionner les longs repères des deux cadrans sous leurs flèches. Sur 10 tours d’entrée, le premier cadran fait un tour et le second avance d’un dixième. Sur 100 tours d’entrée, le deuxième cadran fait un tour complet.</li>
+  </ol></div>
+  <div class="box"><h3>Édition complète</h3>
+    <p>Imprimer les plateaux de <code>Impression/02_Complet_100_etages</code>. Les 3MF sont répartis pour un plateau de 180 × 180 mm. Une teinte par fichier. Les STL unitaires servent aux réimpressions.</p>
+    <p>Visser les panneaux sur un support plat et rigide d’environ 620 × 580 mm. Positionner chaque coin via <code>Implantation_panneaux.csv</code> et utiliser le panneau comme gabarit de perçage. Fraiser légèrement les avant-trous Ø3,56 mm côté mécanisme pour que les têtes fraisées soient affleurantes. Vérifier l’alignement des jonctions et l’entraxe de 29,25 mm entre axes en prise. Les joints prévoient environ 0,38 mm de séparation.</p>
+    <p>Monter par tronçons de 10 étages. À chaque raccord, vérifier la rotation libre avec la transmission en aval déposée. Poser les cadrans après la mécanique, relever le mou dans le sens choisi et aligner le repère long sous la flèche. Les cadrans 010 à 100 par pas de dix reçoivent la couleur champagne.</p>
+    <p>Tourner lentement à la main. Le jeu de denture et les frottements s’additionnent sur un montage de cette taille. Un taux de réduction géométrique exact coexiste avec des mouvements physiques trop petits pour être observés aux étages lointains.</p>
+    <p class="statusline">Finition proposée avec un socle ardoise mat, des roues titane et ivoire, puis les commandes et les dizaines en champagne satiné. Remplir la gorge longue des cadrans d'une teinte contrastée.</p>
+  </div>
+</div>
+<details open><summary>Ordre des pièces, du bas vers le haut</summary>
+<p>La rondelle 08 est sous le moyeu sur chaque axe. Les deux roues de même numéro 18 sont différentes. Le pignon 01 va avec la roue 02 et le pignon 03 va avec la roue 04.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Axe</th><th>Moyeu</th><th>Empilage sur le moyeu, puis capuchon 09</th></tr></thead>
+<tbody>
+<tr><td>Entrée, avant l’étage 001</td><td>06 Entrée</td><td>01 → 07 de 17,5 mm → 13 (bras) + 14 (bouton)</td></tr>
+<tr><td>Sortie impaire 001 à 099</td><td>05 Niveau 14</td><td>04 → 07 de 2,2 mm → 01 → 07 de 7,7 mm → 11 (cadran)</td></tr>
+<tr><td>Sortie paire 002 à 098</td><td>05 Niveau 9,2</td><td>01 → 07 de 11,8 mm → 04 → 07 de 2,9 mm → 11</td></tr>
+<tr><td>Dernière sortie 100, ou 002 du prototype</td><td>05 Niveau 23,8</td><td>04 → 07 de 2,9 mm → 11</td></tr>
+<tr><td>Intermédiaire d’un étage impair</td><td>05 Niveau 9,2</td><td>02 → 07 de 2 mm → 03 → 07 de 12,7 mm → 10 (coiffe)</td></tr>
+<tr><td>Intermédiaire d’un étage pair</td><td>05 Niveau 19</td><td>02 → 07 de 2 mm → 03 → 07 de 2,9 mm → 10</td></tr>
+</tbody></table></div></details>
+<details><summary>Transmission et lecture</summary>
+  <p>Les deux engrènements d’un étage donnent 18/45 × 18/72 = 1/10. Après deux engrènements extérieurs, l’axe de sortie tourne dans le même sens que l’entrée. Les étages impairs se trouvent aux plans Z 9,2 et 14 mm. Les étages pairs se trouvent aux plans Z 19 et 23,8 mm. La largeur des dentures est de 2,8 mm. Les quatre plans évitent les contacts entre étages adjacents.</p>
+  <p>Chaque cadran montre une fraction de son tour courant sur dix graduations. Une révolution complète fait revenir le repère zéro. Le compteur numérique garde le nombre de tours saisi, affiche l’angle théorique et peut signaler le premier tour complet du dernier étage. À 10¹⁰⁰ tours, tous les index affichent de nouveau zéro.</p>
+</details>
+<details><summary>Utiliser le 3MF assemblé</summary>
+  <p>Les fichiers <code>GOGOL_assemblage_100.3mf</code> et <code>GOGOL_essai_2_etages.3mf</code> montrent les positions, les couleurs et l’empilage. Utiliser les 3MF des sous-dossiers <code>Plateaux_180mm</code> pour imprimer. Les axes métal et la planche figurent dans la nomenclature.</p>
+</details>
+</section>
+
+<section id="pieces"><h2>Nomenclature</h2>
+<div class="table-wrap"><table><thead><tr><th>Article</th><th>Essai</th><th>Série</th></tr></thead><tbody id="bom"></tbody></table></div>
+</section>
+</main>
+<footer><div class="wrap">GOGOL · réduction mécanique 10¹⁰⁰ · Guide de fabrication et suivi des tours</div></footer>
+<script id="model" type="application/json">__MODEL__</script>
+<script>
+'use strict';
+const model = JSON.parse(document.getElementById('model').textContent);
+const full = model['100'];
+const test = model['2'];
+const $ = id => document.getElementById(id);
+const ns = 'http://www.w3.org/2000/svg';
+const limit = 10n ** 100n;
+const powers = Array.from({length: 101}, (_, n) => 10n ** BigInt(n));
+let turns = 0n;
+let chosen = 1;
+const disks = [];
+function el(tag, attrs, parent) {
+  const node = document.createElementNS(ns, tag);
+  for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value);
+  parent.appendChild(node);
+  return node;
+}
+function gearPath(r, n, root) {
+  const points = [];
+  for (let tooth = 0; tooth < n; tooth++) {
+    for (const [offset, radius] of [[-.50,root],[-.27,r], [.27,r], [.49,root]]) {
+      const angle = (tooth+offset) * 2*Math.PI/n;
+      points.push([radius*Math.cos(angle), radius*Math.sin(angle)].map(v => v.toFixed(2)).join(','));
+    }
+  }
+  return 'M'+points.join('L')+'Z';
+}
+function text(svg, x, y, fill, size, value, attrs={}) {
+  el('text',{x,y,fill,'font-size':size,'text-anchor':'middle', ...attrs},svg).textContent=value;
+}
+function buildMap() {
+  const svg = $('map');
+  for (const tile of full.socles) {
+    el('rect',{x:tile.x,y:tile.y,width:tile.l,height:tile.p,rx:2.6,fill:'#22292f',stroke:'#3d4951','stroke-width':.8},svg);
+    for (const [x,y] of tile.fixations) el('circle',{cx:x,cy:y,r:1.25,fill:'#81919c'},svg);
+  }
+  const line = full.axes.flatMap(([x,y],i) => i ? [full.stages[i-1][2],[x,y]] : [[x,y]]);
+  el('polyline',{points:line.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#ae8b64','stroke-width':1.12,'stroke-opacity':.75},svg);
+  const plateGear = gearPath(20.8,45,18.7);
+  for (const [i, , [x,y]] of full.stages) {
+    const g = el('g',{transform:'translate('+x+' '+y+')'},svg);
+    el('path',{d:plateGear,fill:i%2?'#384a57':'#46515a',stroke:'#7a8f9b','stroke-width':.46},g);
+    el('circle',{r:14.5,fill:'none',stroke:'#818f95','stroke-opacity':.3, 'stroke-width':.6},g);
+    el('circle',{r:4.2,fill:'#192025',stroke:'#7a8f9b','stroke-width':.65},g);
+  }
+  const large = gearPath(24.05,72,22.88);
+  full.axes.forEach(([x,y],i) => {
+    const group = el('g',{transform:'translate('+x+' '+y+')'},svg);
+    if (!i) {
+      el('circle',{r:12,fill:'#825b37',stroke:'#e8ba82'},group);
+      el('rect',{x:-4,y:-3,width:25,height:6,rx:2,fill:'#e2b37d'},group);
+      el('circle',{cx:18,r:4.4,fill:'#f1d2a4'},group);
+      text(group,0,-17,'#efc18d',5,'ENTRÉE');
+      return;
+    }
+    group.setAttribute('class','station');
+    group.setAttribute('role','button');
+    group.setAttribute('tabindex','0');
+    group.setAttribute('aria-label','Étage '+i);
+    group.addEventListener('click',()=>select(i));
+    group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(i);}});
+    el('path',{d:large,fill:i%2?'#677781':'#7e8381',stroke:'#a5b0ad','stroke-opacity':.55,'stroke-width':.38},group);
+    el('circle',{class:'screen',r:14,fill:i%10?'#252f37':'#413327',stroke:'#7a8a90','stroke-width':.8},group);
+    const wheel = el('g',{},group);
+    const bearing = full.reperes[i-1][1];
+    for(let j=0;j<10;j++){
+      const t = j*Math.PI/5+bearing;
+      const a = j?11.0:8.7;
+      el('line',{x1:a*Math.cos(t),y1:a*Math.sin(t),x2:13*Math.cos(t),y2:13*Math.sin(t),stroke:j?'#9e9d93':'#f4c085','stroke-width':j?.65:1.3},wheel);
+    }
+    const pointer = el('g',{transform:'rotate('+bearing*180/Math.PI+')'},group);
+    el('path',{d:'M14.75,0 L23,-2 L23,2 Z',fill:'#f1dfc0',stroke:'#161c20','stroke-width':.45},pointer);
+    text(group,0,2.6,'#f4e9d5',9,'0',{'font-weight':700,'font-family':'Consolas, monospace'});
+    const digit = group.lastElementChild;
+    text(group,0,-17,'#f4e9d5',5.3,String(i).padStart(3,'0'),{'font-weight':700,'letter-spacing':.45});
+    disks.push({group,wheel,digit,stage:i});
+  });
+}
+function select(i){
+  chosen=i;
+  draw();
+}
+function parse(str) {
+  const clean = str.trim().replace(/[ _\u00a0\u202f]/g,'');
+  const exponent = /^10\^([0-9]{1,3})$/.exec(clean);
+  if (exponent && Number(exponent[1])<=100) return powers[Number(exponent[1])];
+  if (!/^\d{1,101}$/.test(clean)) return null;
+  const value=BigInt(clean);
+  return value<=limit?value:null;
+}
+function save() {
+  try { localStorage.setItem('gogol.turns',turns.toString()); } catch {}
+}
+function set(value) {
+  turns=value>limit?limit:value;
+  $('turns').value=turns.toString();
+  $('invalid').textContent='';
+  save();
+  draw();
+}
+function state(i) {
+  const remainder=turns%powers[i];
+  const angle=Number(remainder*360000n/powers[i])/1000;
+  return {digit:Number(remainder/powers[i-1]),angle,rotations:turns/powers[i]};
+}
+function sci(n, exponent) {
+  const digits=n.toString();
+  const m=digits.slice(0,1)+(digits.length>1?','+digits.slice(1,4).replace(/0+$/,''):'');
+  return m.replace(/,$/,'')+' × 10'+String(digits.length-1+exponent).split('').map(c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]||'⁻').join('');
+}
+function draw(){
+  const completed = turns===0n?0:turns.toString().length-1;
+  $('progress').textContent=completed+' / 100';
+  $('bar').style.width=completed+'%';
+  $('levelMeter').setAttribute('aria-valuenow',completed);
+  $('next').textContent=completed===100?'Le dernier cadran a effectué un tour complet.':
+    'L’étage '+String(completed+1).padStart(3,'0')+' fera son premier tour à 10^'+(completed+1)+' tours.';
+  $('fraction').textContent=turns===0n?'0 %':turns===limit?'100 %':sci(turns,-98)+' %';
+  $('exact').textContent=turns+' / 10^100 tours';
+  const id=String(chosen).padStart(3,'0');
+  const selected=state(chosen);
+  $('selection').textContent='Étage '+id;
+  $('selectedLabel').textContent='Étage '+id;
+  $('digit').textContent='Index '+selected.digit;
+  $('detail').textContent=selected.angle.toLocaleString('fr-FR',{maximumFractionDigits:3})+'° dans le tour courant · '+selected.rotations+' tour(s) complet(s).';
+  for(const {group,wheel,digit,stage} of disks){
+    const s=state(stage);
+    wheel.setAttribute('transform','rotate('+s.angle+')');
+    digit.textContent=s.digit;
+    group.classList.toggle('selected',stage===chosen);
+    group.setAttribute('aria-pressed',String(stage===chosen));
+  }
+}
+function buildBom(){
+  const b=document.querySelector('#bom');
+  const rows=Object.keys(full.quantites).map(k=>[k.replaceAll('_',' '),test.quantites[k]||0,full.quantites[k]]);
+  rows.push(['15 Jauge de perçages',1,1],['Panneaux du socle',test.socles.length,full.socles.length],
+    ['Plateaux 3MF de 180 mm',test.plateaux.length,full.plateaux.length],['Axes acier Ø3 × 35 mm',5,201],
+    ['Axe de bouton Ø4 × 17 mm',1,1],
+    ['Vis de fixation Ø3 mm, longueur adaptée à la planche',test.socles.reduce((s,t)=>s+t.fixations.length,0),full.socles.reduce((s,t)=>s+t.fixations.length,0)],
+    ['Planche plane et rigide', 'env. 175 × 80 mm','env. 620 × 580 mm']);
+  for(const row of rows){
+    const tr=b.insertRow();
+    for(const field of row)tr.insertCell().textContent=field;
+  }
+}
+for(const [id,amount] of [['plus',1n],['ten',10n],['hundred',100n]]) $(id).addEventListener('click',()=>set(turns+amount));
+$('goal').addEventListener('click',()=>set(limit));
+$('zero').addEventListener('click',()=>set(0n));
+$('turns').addEventListener('input',e=>{
+  const val=parse(e.target.value);
+  if(val===null){$('invalid').textContent='Saisir une valeur entière entre 0 et 10^100.';return;}
+  $('invalid').textContent='';
+  turns=val;save();draw();
+});
+try { turns=parse(localStorage.getItem('gogol.turns')||'0')||0n; } catch {}
+$('turns').value=turns;
+buildMap();
+buildBom();
+draw();
+</script>
+</html>

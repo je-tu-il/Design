@@ -1,0 +1,16 @@
+GOGOL / CONTRÔLES NUMÉRIQUES
+
+2 étages · 40 pièces montées + 1 jauge · 1 plateau(x)
+Rapports de conduite théoriques des deux dentures, 1.458 / 1.481.
+Aucune intersection de flancs aux 181 positions échantillonnées sur chaque engrènement type.
+Volume maximal à 100 % de matière, jauge comprise, 99 cm³.
+Toutes les pièces d'impression reposent à Z0 et ont 2 mm d'écart en XY entre leurs enveloppes.
+
+100 étages · 1731 pièces montées + 1 jauge · 54 plateau(x)
+Rapports de conduite théoriques des deux dentures, 1.458 / 1.481.
+Aucune intersection de flancs aux 181 positions échantillonnées sur chaque engrènement type.
+Volume maximal à 100 % de matière, jauge comprise, 3 281 cm³.
+Toutes les pièces d'impression reposent à Z0 et ont 2 mm d'écart en XY entre leurs enveloppes.
+Écart de denture hors prise sur un même plan, au moins 10.36 mm.
+
+Essai d’impression, montage et effort de manivelle à vérifier sur pièce.

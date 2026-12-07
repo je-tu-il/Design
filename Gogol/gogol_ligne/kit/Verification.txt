@@ -1,0 +1,22 @@
+GOGOL · ÉDITION LINÉAIRE · CONTRÔLES NUMÉRIQUES
+
+Le pignon de 10 dents entraîne la roue suivante, de 100 dents, à entraxe de 39,60 mm.
+La chaîne de 100 sorties a un rapport idéal de 10⁻¹⁰⁰. Les axes sont rectilignes.
+Les trois plans de prise ont pour bases nominales Z = 8,20 / 13,80 / 19,40 mm.
+Les flancs sont contrôlés à 361 positions par pas de dent, pour un entraxe nominal et à ±0,05 mm.
+Les STL sont fermés, avec des arêtes partagées par deux triangles d’orientations cohérentes.
+Les 3MF de production posent les pièces au niveau du plateau et respectent une séparation de 2 mm.
+
+4 étages · 23 pièces imprimées + une jauge
+2 fichiers de plateau sur 180 × 180 mm, dont les quantités ont été contrôlées.
+Rapport de conduite théorique de 1.217.
+Jeu nominal entre pointe de roue et moyeu voisin de 0.42 mm.
+Écart minimal entre enveloppes de roues indépendantes, sur un même plan, de 38.39 mm.
+
+100 étages · 439 pièces imprimées + une jauge
+47 fichiers de plateau sur 180 × 180 mm, dont les quantités ont été contrôlées.
+Rapport de conduite théorique de 1.217.
+Jeu nominal entre pointe de roue et moyeu voisin de 0.42 mm.
+Écart minimal entre enveloppes de roues indépendantes, sur un même plan, de 38.39 mm.
+
+Impression et effort de manivelle à valider sur l’objet physique.
